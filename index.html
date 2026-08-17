@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shruti ❤️ My Cutie — Couples Day</title>
+<meta name="description" content="A little Couples Day surprise made especially for Shruti, my Cutie.">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;700&display=swap');
+
+*{box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
+body{
+  margin:0;
+  color:#58263d;
+  font-family:'DM Sans',sans-serif;
+  background:
+    radial-gradient(circle at 15% 10%,#fff 0 8%,transparent 30%),
+    radial-gradient(circle at 90% 20%,#ffd1e3 0 8%,transparent 25%),
+    linear-gradient(135deg,#fff8fb,#ffe0ec 55%,#f5b3cf);
+  min-height:100vh;
+  overflow-x:hidden;
+}
+
+body:before{
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  background-image:
+    radial-gradient(#ffffff99 1px,transparent 1px);
+  background-size:30px 30px;
+  opacity:.35;
+}
+
+.wrap{
+  max-width:1050px;
+  margin:auto;
+  padding:25px 18px 70px;
+  text-align:center;
+}
+
+.hero,.box,.quote-card,.reasons{
+  background:#ffffffb8;
+  backdrop-filter:blur(16px);
+  -webkit-backdrop-filter:blur(16px);
+  border:1px solid #ffffff;
+  box-shadow:0 25px 70px #7b294018;
+}
+
+.hero{
+  padding:45px 22px 38px;
+  border-radius:35px;
+  position:relative;
+  overflow:hidden;
+}
+
+.hero:after{
+  content:"💕";
+  position:absolute;
+  font-size:120px;
+  opacity:.08;
+  right:-10px;
+  top:10px;
+  transform:rotate(15deg);
+}
+
+.tiny{
+  letter-spacing:4px;
+  text-transform:uppercase;
+  font-size:11px;
+  font-weight:700;
+  color:#a75a79;
+}
+
+.date{
+  display:inline-block;
+  margin-top:12px;
+  padding:8px 15px;
+  border-radius:50px;
+  background:#fff0f6;
+  color:#9b2858;
+  font-size:12px;
+  font-weight:700;
+  box-shadow:0 8px 20px #9d245615;
+}
+
+.heart{
+  font-size:55px;
+  animation:p 1.6s infinite;
+}
+
+.hero h1{
+  font:700 clamp(65px,13vw,125px)/.8 'Cormorant Garamond',serif;
+  color:#8d2450;
+  margin:25px 0 12px;
+}
+
+.hero h2{
+  font:600 clamp(25px,5vw,36px) 'Cormorant Garamond',serif;
+  margin:0;
+}
+
+.hero h2 span{
+  color:#b52c65;
+}
+
+.lead{
+  max-width:690px;
+  margin:25px auto;
+  line-height:1.85;
+  color:#75455b;
+  font-size:15px;
+}
+
+.btn{
+  border:0;
+  border-radius:99px;
+  padding:14px 25px;
+  background:linear-gradient(135deg,#9d2456,#c83c76);
+  color:white;
+  font-weight:700;
+  cursor:pointer;
+  box-shadow:0 12px 28px #9d245633;
+  transition:.25s;
+}
+
+.btn:hover{
+  transform:translateY(-3px);
+  box-shadow:0 15px 35px #9d245644;
+}
+
+.surprise{
+  display:none;
+  max-width:680px;
+  margin:22px auto 0;
+  padding:22px;
+  border-radius:22px;
+  background:#fff0f6;
+  color:#8d2852;
+  font:600 23px/1.5 'Cormorant Garamond',serif;
+  animation:appear .6s ease;
+}
+
+/* Couple Image */
+
+.couple-card{
+  margin:45px auto 0;
+  max-width:760px;
+  position:relative;
+}
+
+.couple-card img{
+  width:100%;
+  height:420px;
+  object-fit:cover;
+  border-radius:30px;
+  display:block;
+  box-shadow:0 25px 60px #7b29402b;
+  border:6px solid #ffffffaa;
+}
+
+.photo-caption{
+  margin-top:-28px;
+  position:relative;
+  display:inline-block;
+  background:#fffafc;
+  padding:13px 25px;
+  border-radius:50px;
+  font:700 20px 'Cormorant Garamond',serif;
+  color:#8d2852;
+  box-shadow:0 10px 30px #7b294025;
+}
+
+/* Sections */
+
+.section{
+  margin-top:58px;
+}
+
+.section h3{
+  font:700 43px 'Cormorant Garamond',serif;
+  color:#7e264b;
+  margin-bottom:25px;
+}
+
+.section-sub{
+  max-width:650px;
+  margin:-12px auto 25px;
+  color:#80566a;
+  font-size:14px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+}
+
+.box{
+  padding:28px;
+  border-radius:28px;
+  text-align:left;
+  transition:.25s;
+}
+
+.box:hover{
+  transform:translateY(-5px);
+}
+
+.box .ico{
+  font-size:31px;
+}
+
+.box h4{
+  font:700 27px 'Cormorant Garamond',serif;
+  margin:12px 0 7px;
+  color:#81264b;
+}
+
+.box p{
+  font-size:14px;
+  line-height:1.75;
+  color:#765267;
+}
+
+/* Quotes */
+
+.quote-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:18px;
+}
+
+.quote-card{
+  padding:30px;
+  border-radius:27px;
+  position:relative;
+}
+
+.quote-card:before{
+  content:"“";
+  font:700 70px 'Cormorant Garamond',serif;
+  position:absolute;
+  left:18px;
+  top:0;
+  color:#efabc5;
+}
+
+.quote-card p{
+  font:600 italic 25px/1.5 'Cormorant Garamond',serif;
+  color:#78304e;
+  margin:18px 0 5px;
+}
+
+.quote-card small{
+  color:#a05c79;
+}
+
+/* Reasons */
+
+.reasons{
+  max-width:800px;
+  margin:auto;
+  padding:35px;
+  border-radius:30px;
+}
+
+.reason{
+  display:flex;
+  align-items:center;
+  gap:16px;
+  text-align:left;
+  padding:17px 5px;
+  border-bottom:1px solid #efc8d8;
+}
+
+.reason:last-child{
+  border-bottom:0;
+}
+
+.reason-icon{
+  font-size:28px;
+  min-width:40px;
+}
+
+.reason strong{
+  color:#81264b;
+}
+
+.reason span{
+  color:#765267;
+  font-size:14px;
+  line-height:1.6;
+}
+
+/* Letter */
+
+.letter{
+  max-width:760px;
+  margin:auto;
+  background:#fffdfb;
+  border-radius:10px;
+  padding:40px;
+  text-align:left;
+  box-shadow:0 20px 55px #6b2b3b18;
+  position:relative;
+}
+
+.letter:before{
+  content:"💌";
+  position:absolute;
+  right:25px;
+  top:20px;
+  font-size:32px;
+}
+
+.letter p{
+  font:19px/1.85 'Cormorant Garamond',serif;
+}
+
+.sign{
+  text-align:right;
+  font:700 25px 'Cormorant Garamond',serif;
+  color:#9a2855;
+}
+
+/* Final */
+
+.final{
+  margin-top:60px;
+  padding:45px 25px;
+  border-radius:35px;
+  background:linear-gradient(135deg,#9d2456,#c43b74);
+  color:white;
+  box-shadow:0 25px 60px #7b294033;
+}
+
+.final .big-heart{
+  font-size:60px;
+  animation:p 1.7s infinite;
+}
+
+.final h3{
+  font:700 48px 'Cormorant Garamond',serif;
+  margin:12px 0;
+}
+
+.final p{
+  max-width:600px;
+  margin:auto;
+  line-height:1.8;
+  color:#ffeaf3;
+}
+
+.footer{
+  margin-top:40px;
+  font-size:13px;
+  color:#996078;
+}
+
+/* Floating hearts */
+
+.float-heart{
+  position:fixed;
+  pointer-events:none;
+  z-index:20;
+  font-size:22px;
+  animation:floatUp 3s ease-out forwards;
+}
+
+/* Animations */
+
+@keyframes p{
+  50%{transform:scale(1.14)}
+}
+
+@keyframes floatUp{
+  0%{
+    transform:translateY(0) rotate(0);
+    opacity:1;
+  }
+  100%{
+    transform:translateY(-90vh) rotate(35deg);
+    opacity:0;
+  }
+}
+
+@keyframes appear{
+  from{
+    opacity:0;
+    transform:translateY(10px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+@media(max-width:700px){
+
+  .wrap{
+    padding:15px 12px 50px;
+  }
+
+  .hero{
+    padding:38px 17px;
+    border-radius:28px;
+  }
+
+  .hero h1{
+    font-size:76px;
+  }
+
+  .couple-card img{
+    height:300px;
+    border-radius:23px;
+  }
+
+  .grid,
+  .quote-grid{
+    grid-template-columns:1fr;
+  }
+
+  .section h3{
+    font-size:36px;
+  }
+
+  .letter{
+    padding:28px 23px;
+  }
+
+  .reasons{
+    padding:25px 20px;
+  }
+
+  .final h3{
+    font-size:40px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="wrap">
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="heart">❤️</div>
+
+    <div class="tiny">A little something for my favourite person</div>
+
+    <div class="date">18 AUGUST 2026 • COUPLES DAY 💕</div>
+
+    <h1>Shruti</h1>
+
+    <h2>
+      my Cutie, my favourite <span>person</span> ✨
+    </h2>
+
+    <p class="lead">
+      Today is Couples Day, but honestly...
+      I don't need a special day to celebrate you.
+      Having you in my life already feels like having
+      a little piece of happiness with me every day. ❤️
+    </p>
+
+    <button class="btn" onclick="surprise()">
+      Open your little surprise 💌
+    </button>
+
+    <div id="s" class="surprise">
+      “If I had to choose my favourite place in the world,
+      I'd choose wherever you are.” 🌙💕
+    </div>
+
+  </section>
+
+
+  <!-- COUPLE PHOTO -->
+
+  <section class="couple-card">
+
+    <img
+      src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=1200&q=85"
+      alt="Happy couple together"
+    >
+
+    <div class="photo-caption">
+      You + Me = My favourite story ❤️
+    </div>
+
+  </section>
+
+
+  <!-- THINGS I LOVE -->
+
+  <section class="section">
+
+    <h3>Why you're my favourite person</h3>
+
+    <p class="section-sub">
+      A few little things that make you, well... <b>you</b>. 💕
+    </p>
+
+    <div class="grid">
+
+      <article class="box">
+        <div class="ico">🌷</div>
+        <h4>Your smile</h4>
+        <p>
+          Somehow, your smile makes even an ordinary day
+          feel like something worth remembering.
+        </p>
+      </article>
+
+      <article class="box">
+        <div class="ico">🫶</div>
+        <h4>Your heart</h4>
+        <p>
+          You have this beautiful way of making people feel
+          cared for, understood and loved.
+        </p>
+      </article>
+
+      <article class="box">
+        <div class="ico">✨</div>
+        <h4>Just you</h4>
+        <p>
+          No big reason. No complicated explanation.
+          I simply like having you around. A lot.
+        </p>
+      </article>
+
+    </div>
+
+  </section>
+
+
+  <!-- COUPLES QUOTES -->
+
+  <section class="section">
+
+    <h3>Little quotes for us 💕</h3>
+
+    <div class="quote-grid">
+
+      <div class="quote-card">
+        <p>
+          “The best thing about having someone special
+          is getting to make ordinary moments feel special.”
+        </p>
+        <small>— Just a little thought for you ❤️</small>
+      </div>
+
+      <div class="quote-card">
+        <p>
+          “I don't want a perfect love story.
+          I just want one where we keep choosing each other.”
+        </p>
+        <small>— For my Cutie 🌙</small>
+      </div>
+
+      <div class="quote-card">
+        <p>
+          “Somewhere between hello and forever,
+          I hope there are a million little moments with you.”
+        </p>
+        <small>— 💕</small>
+      </div>
+
+      <div class="quote-card">
+        <p>
+          “Home isn't always a place.
+          Sometimes, it's simply a person.”
+        </p>
+        <small>— And you feel a little like home. 🏡❤️</small>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- REASONS -->
+
+  <section class="section">
+
+    <h3>A few promises 🤍</h3>
+
+    <div class="reasons">
+
+      <div class="reason">
+        <div class="reason-icon">🌸</div>
+        <div>
+          <strong>I'll celebrate your little wins.</strong><br>
+          <span>
+            Even the tiny ones that nobody else notices.
+          </span>
+        </div>
+      </div>
+
+      <div class="reason">
+        <div class="reason-icon">🌙</div>
+        <div>
+          <strong>I'll be there on the difficult days too.</strong><br>
+          <span>
+            You don't have to be happy all the time to be loved.
+          </span>
+        </div>
+      </div>
+
+      <div class="reason">
+        <div class="reason-icon">🫶</div>
+        <div>
+          <strong>I'll keep choosing you.</strong><br>
+          <span>
+            Not just on Couples Day, but in all the ordinary days between.
+          </span>
+        </div>
+      </div>
+
+      <div class="reason">
+        <div class="reason-icon">💗</div>
+        <div>
+          <strong>I'll always remind you.</strong><br>
+          <span>
+            Whenever you forget, I'll remind you how special you are.
+          </span>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- LETTER -->
+
+  <section class="section">
+
+    <h3>A little letter for my Cutie 💌</h3>
+
+    <div class="letter">
+
+      <p>Dear Cutie,</p>
+
+      <p>
+        Happy Couples Day. ❤️
+      </p>
+
+      <p>
+        I know one day on the calendar can't possibly
+        describe everything someone means to you.
+        Still, I wanted to use this day as an excuse
+        to tell you something simple:
+        <b>I'm really happy that you're you.</b>
+      </p>
+
+      <p>
+        I hope we always have reasons to laugh at silly things,
+        conversations that somehow last way too long,
+        random little memories that become our favourites,
+        and moments where we look at each other and think,
+        “yeah... I'm lucky.”
+      </p>
+
+      <p>
+        And whenever life gets busy or complicated,
+        I hope we never forget the little things —
+        the smiles, the teasing, the hugs,
+        the “take care” messages,
+        and all those tiny moments that quietly mean everything.
+      </p>
+
+      <p>
+        So here's to us.
+        To today.
+        To tomorrow.
+        And to all the beautiful little moments
+        we haven't lived yet. 🌙💕
+      </p>
+
+      <div class="sign">
+        — For Shruti,<br>
+        my Cutie ❤️
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- FINAL MESSAGE -->
+
+  <section class="final">
+
+    <div class="big-heart">💗</div>
+
+    <h3>Happy Couples Day, Cutie</h3>
+
+    <p>
+      If this little page could give you one thing,
+      I hope it gives you a smile.
+      Because your smile is still one of my favourite things
+      in this whole world.
+    </p>
+
+    <br>
+
+    <p>
+      <b>18.08.2026</b><br>
+      A tiny date for a very big feeling. ❤️
+    </p>
+
+  </section>
+
+
+  <div class="footer">
+    Made with love, a little craziness,
+    and a whole lot of feelings for one very special Cutie. ❤️
+  </div>
+
+</main>
+
+
+<script>
+
+function surprise(){
+
+  const message = document.getElementById('s');
+  const button = document.querySelector('.btn');
+
+  message.style.display = 'block';
+
+  button.textContent = 'You found the secret 💕';
+
+  // Create floating hearts
+
+  for(let i=0;i<20;i++){
+
+    let h = document.createElement('span');
+
+    h.className = 'float-heart';
+
+    h.textContent =
+      ['♥','♡','💕','💗','💖','💘'][Math.floor(Math.random()*6)];
+
+    h.style.left = Math.random()*100 + 'vw';
+    h.style.top = (75 + Math.random()*20) + 'vh';
+    h.style.fontSize = (18 + Math.random()*20) + 'px';
+
+    document.body.appendChild(h);
+
+    setTimeout(()=>{
+      h.remove();
+    },3000);
+
+  }
+
+}
+
+
+/* Occasional tiny hearts in the background */
+
+setInterval(()=>{
+
+  if(Math.random() > .55){
+
+    let h = document.createElement('span');
+
+    h.className = 'float-heart';
+
+    h.textContent = '♡';
+
+    h.style.left = Math.random()*100 + 'vw';
+    h.style.top = '95vh';
+    h.style.color = '#c83c76';
+
+    document.body.appendChild(h);
+
+    setTimeout(()=>{
+      h.remove();
+    },3000);
+
+  }
+
+},1200);
+
+</script>
+
+</body>
+</html>
