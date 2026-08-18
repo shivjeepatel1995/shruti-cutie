@@ -484,7 +484,7 @@ body:before{
       I'd choose wherever you are.” 🌙💕
     </div>
 
-    <div id="s" class="Promise">
+    <div id="P" class="Promise">
       “Tm roothoge toh 
       mana lenge,
       tm chidhoge toh
@@ -754,6 +754,40 @@ body:before{
 function surprise(){
 
   const message = document.getElementById('s');
+  const button = document.querySelector('.btn');
+
+  message.style.display = 'block';
+
+  button.textContent = 'You found the secret 💕';
+
+  // Create floating hearts
+
+  for(let i=0;i<20;i++){
+
+    let h = document.createElement('span');
+
+    h.className = 'float-heart';
+
+    h.textContent =
+      ['♥','♡','💕','💗','💖','💘'][Math.floor(Math.random()*6)];
+
+    h.style.left = Math.random()*100 + 'vw';
+    h.style.top = (75 + Math.random()*20) + 'vh';
+    h.style.fontSize = (18 + Math.random()*20) + 'px';
+
+    document.body.appendChild(h);
+
+    setTimeout(()=>{
+      h.remove();
+    },3000);
+
+  }
+
+}
+
+  function Promise(){
+
+  const message = document.getElementById('P');
   const button = document.querySelector('.btn');
 
   message.style.display = 'block';
