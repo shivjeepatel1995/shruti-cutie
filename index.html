@@ -9,9 +9,13 @@
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;700&display=swap');
 
-*{box-sizing:border-box}
+*{
+  box-sizing:border-box;
+}
 
-html{scroll-behavior:smooth}
+html{
+  scroll-behavior:smooth;
+}
 
 body{
   margin:0;
@@ -43,7 +47,10 @@ body:before{
   text-align:center;
 }
 
-.hero,.box,.quote-card,.reasons{
+.hero,
+.box,
+.quote-card,
+.reasons{
   background:#ffffffb8;
   backdrop-filter:blur(16px);
   -webkit-backdrop-filter:blur(16px);
@@ -116,6 +123,14 @@ body:before{
   font-size:15px;
 }
 
+.button-row{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:12px;
+  flex-wrap:wrap;
+}
+
 .btn{
   border:0;
   border-radius:99px;
@@ -133,6 +148,10 @@ body:before{
   box-shadow:0 15px 35px #9d245644;
 }
 
+.btn:active{
+  transform:translateY(0);
+}
+
 .surprise{
   display:none;
   max-width:680px;
@@ -143,6 +162,7 @@ body:before{
   color:#8d2852;
   font:600 23px/1.5 'Cormorant Garamond',serif;
   animation:appear .6s ease;
+  white-space:normal;
 }
 
 /* Couple Image */
@@ -375,7 +395,9 @@ body:before{
 /* Animations */
 
 @keyframes p{
-  50%{transform:scale(1.14)}
+  50%{
+    transform:scale(1.14);
+  }
 }
 
 @keyframes floatUp{
@@ -383,6 +405,7 @@ body:before{
     transform:translateY(0) rotate(0);
     opacity:1;
   }
+
   100%{
     transform:translateY(-90vh) rotate(35deg);
     opacity:0;
@@ -394,6 +417,7 @@ body:before{
     opacity:0;
     transform:translateY(10px);
   }
+
   to{
     opacity:1;
     transform:translateY(0);
@@ -440,6 +464,15 @@ body:before{
   .final h3{
     font-size:40px;
   }
+
+  .button-row{
+    flex-direction:column;
+  }
+
+  .btn{
+    width:100%;
+    max-width:320px;
+  }
 }
 </style>
 </head>
@@ -454,9 +487,13 @@ body:before{
 
     <div class="heart">❤️</div>
 
-    <div class="tiny">A little something for my favourite person</div>
+    <div class="tiny">
+      A little something for my favourite person
+    </div>
 
-    <div class="date">18 AUGUST 2026 • COUPLES DAY 💕</div>
+    <div class="date">
+      18 AUGUST 2026 • COUPLES DAY 💕
+    </div>
 
     <h1>Shruti</h1>
 
@@ -471,32 +508,45 @@ body:before{
       a little piece of happiness with me every day. ❤️
     </p>
 
-    <button class="btn" onclick="surprise()">
-      Open your little surprise 💌
-    </button>
+    <div class="button-row">
 
-    <button class="btn" onclick="Promise()">
-      Open my little Promise 💌
-    </button>
+      <button
+        id="surpriseBtn"
+        class="btn"
+        onclick="surprise()">
+        Open your little surprise 💌
+      </button>
+
+      <button
+        id="promiseBtn"
+        class="btn"
+        onclick="showPromise()">
+        Open my little Promise 💌
+      </button>
+
+    </div>
+
+    <!-- Surprise -->
 
     <div id="s" class="surprise">
       “If I had to choose my favourite place in the world,
       I'd choose wherever you are.” 🌙💕
     </div>
 
-    <div id="P" class="Promise">
-      “Tm roothoge toh 
-      mana lenge,
-      tm chidhoge toh
-      hasa denge,
-      tm kahoge jao yahan se,
-      hm paas hi baith jayenge...
-      
-      thoda tum tang kar lena,
-      thoda hm sata lenge,
-      tm humein boring keh dena,
-      hm tmhe phir bhi 
-      apna bana lenge...” 🌙💕
+    <!-- Promise -->
+
+    <div id="P" class="surprise">
+
+      “Tm roothoge toh mana lenge,<br>
+      tm chidhoge toh hasa denge,<br>
+      tm kahoge jao yahan se,<br>
+      hm paas hi baith jayenge...<br><br>
+
+      thoda tum tang kar lena,<br>
+      thoda hm sata lenge,<br>
+      tm humein boring keh dena,<br>
+      hm tmhe phir bhi apna bana lenge...” 🌙💕
+
     </div>
 
   </section>
@@ -522,7 +572,9 @@ body:before{
 
   <section class="section">
 
-    <h3>Why you're my favourite person</h3>
+    <h3>
+      Why you're my favourite person
+    </h3>
 
     <p class="section-sub">
       A few little things that make you, well... <b>you</b>. 💕
@@ -531,30 +583,44 @@ body:before{
     <div class="grid">
 
       <article class="box">
+
         <div class="ico">🌷</div>
+
         <h4>Your smile</h4>
+
         <p>
           Somehow, your smile makes even an ordinary day
           feel like something worth remembering.
         </p>
+
       </article>
 
+
       <article class="box">
+
         <div class="ico">🫶</div>
+
         <h4>Your heart</h4>
+
         <p>
           You have this beautiful way of making people feel
           cared for, understood and loved.
         </p>
+
       </article>
 
+
       <article class="box">
+
         <div class="ico">✨</div>
+
         <h4>Just you</h4>
+
         <p>
           No big reason. No complicated explanation.
           I simply like having you around. A lot.
         </p>
+
       </article>
 
     </div>
@@ -566,40 +632,65 @@ body:before{
 
   <section class="section">
 
-    <h3>Little quotes for us 💕</h3>
+    <h3>
+      Little quotes for us 💕
+    </h3>
 
     <div class="quote-grid">
 
       <div class="quote-card">
+
         <p>
           “The best thing about having someone special
           is getting to make ordinary moments feel special.”
         </p>
-        <small>— Just a little thought for you ❤️</small>
+
+        <small>
+          — Just a little thought for you ❤️
+        </small>
+
       </div>
 
+
       <div class="quote-card">
+
         <p>
           “I don't want a perfect love story.
           I just want one where we keep choosing each other.”
         </p>
-        <small>— For my Cutie 🌙</small>
+
+        <small>
+          — For my Cutie 🌙
+        </small>
+
       </div>
 
+
       <div class="quote-card">
+
         <p>
           “Somewhere between hello and forever,
           I hope there are a million little moments with you.”
         </p>
-        <small>— 💕</small>
+
+        <small>
+          — 💕
+        </small>
+
       </div>
 
+
       <div class="quote-card">
+
         <p>
           “Home isn't always a place.
           Sometimes, it's simply a person.”
         </p>
-        <small>— And you feel a little like home. 🏡❤️</small>
+
+        <small>
+          — And you feel a little like home. 🏡❤️
+        </small>
+
       </div>
 
     </div>
@@ -611,48 +702,85 @@ body:before{
 
   <section class="section">
 
-    <h3>A few promises 🤍</h3>
+    <h3>
+      A few promises 🤍
+    </h3>
 
     <div class="reasons">
 
       <div class="reason">
+
         <div class="reason-icon">🌸</div>
+
         <div>
-          <strong>I'll celebrate your little wins.</strong><br>
+          <strong>
+            I'll celebrate your little wins.
+          </strong>
+
+          <br>
+
           <span>
             Even the tiny ones that nobody else notices.
           </span>
         </div>
+
       </div>
 
+
       <div class="reason">
+
         <div class="reason-icon">🌙</div>
+
         <div>
-          <strong>I'll be there on the difficult days too.</strong><br>
+          <strong>
+            I'll be there on the difficult days too.
+          </strong>
+
+          <br>
+
           <span>
             You don't have to be happy all the time to be loved.
           </span>
         </div>
+
       </div>
 
+
       <div class="reason">
+
         <div class="reason-icon">🫶</div>
+
         <div>
-          <strong>I'll keep choosing you.</strong><br>
+          <strong>
+            I'll keep choosing you.
+          </strong>
+
+          <br>
+
           <span>
             Not just on Couples Day, but in all the ordinary days between.
           </span>
         </div>
+
       </div>
 
+
       <div class="reason">
+
         <div class="reason-icon">💗</div>
+
         <div>
-          <strong>I'll always remind you.</strong><br>
+          <strong>
+            I'll always remind you.
+          </strong>
+
+          <br>
+
           <span>
             Whenever you forget, I'll remind you how special you are.
           </span>
         </div>
+
       </div>
 
     </div>
@@ -664,11 +792,15 @@ body:before{
 
   <section class="section">
 
-    <h3>A little letter for my Cutie 💌</h3>
+    <h3>
+      A little letter for my Cutie 💌
+    </h3>
 
     <div class="letter">
 
-      <p>Dear Cutie,</p>
+      <p>
+        Dear Cutie,
+      </p>
 
       <p>
         Happy Couples Day. ❤️
@@ -720,9 +852,13 @@ body:before{
 
   <section class="final">
 
-    <div class="big-heart">💗</div>
+    <div class="big-heart">
+      💗
+    </div>
 
-    <h3>Happy Couples Day, Cutie</h3>
+    <h3>
+      Happy Couples Day, Cutie
+    </h3>
 
     <p>
       If this little page could give you one thing,
@@ -751,78 +887,83 @@ body:before{
 
 <script>
 
+/* =========================
+   SURPRISE BUTTON
+========================= */
+
 function surprise(){
 
   const message = document.getElementById('s');
-  const button = document.querySelector('.btn');
+  const button = document.getElementById('surpriseBtn');
 
   message.style.display = 'block';
 
   button.textContent = 'You found the secret 💕';
 
-  // Create floating hearts
-
-  for(let i=0;i<20;i++){
-
-    let h = document.createElement('span');
-
-    h.className = 'float-heart';
-
-    h.textContent =
-      ['♥','♡','💕','💗','💖','💘'][Math.floor(Math.random()*6)];
-
-    h.style.left = Math.random()*100 + 'vw';
-    h.style.top = (75 + Math.random()*20) + 'vh';
-    h.style.fontSize = (18 + Math.random()*20) + 'px';
-
-    document.body.appendChild(h);
-
-    setTimeout(()=>{
-      h.remove();
-    },3000);
-
-  }
+  createFloatingHearts();
 
 }
 
-  function Promise(){
+
+/* =========================
+   PROMISE BUTTON
+========================= */
+
+function showPromise(){
 
   const message = document.getElementById('P');
-  const button = document.querySelector('.btn');
+  const button = document.getElementById('promiseBtn');
 
   message.style.display = 'block';
 
-  button.textContent = 'You found the secret 💕';
+  button.textContent = 'You found the promise 💕';
 
-  // Create floating hearts
+  createFloatingHearts();
 
-  for(let i=0;i<20;i++){
+}
+
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+function createFloatingHearts(){
+
+  for(let i = 0; i < 20; i++){
 
     let h = document.createElement('span');
 
     h.className = 'float-heart';
 
     h.textContent =
-      ['♥','♡','💕','💗','💖','💘'][Math.floor(Math.random()*6)];
+      ['♥','♡','💕','💗','💖','💘']
+      [Math.floor(Math.random() * 6)];
 
-    h.style.left = Math.random()*100 + 'vw';
-    h.style.top = (75 + Math.random()*20) + 'vh';
-    h.style.fontSize = (18 + Math.random()*20) + 'px';
+    h.style.left =
+      Math.random() * 100 + 'vw';
+
+    h.style.top =
+      (75 + Math.random() * 20) + 'vh';
+
+    h.style.fontSize =
+      (18 + Math.random() * 20) + 'px';
 
     document.body.appendChild(h);
 
-    setTimeout(()=>{
+    setTimeout(() => {
       h.remove();
-    },3000);
+    }, 3000);
 
   }
 
 }
 
 
-/* Occasional tiny hearts in the background */
+/* =========================
+   OCCASIONAL BACKGROUND HEARTS
+========================= */
 
-setInterval(()=>{
+setInterval(() => {
 
   if(Math.random() > .55){
 
@@ -832,19 +973,22 @@ setInterval(()=>{
 
     h.textContent = '♡';
 
-    h.style.left = Math.random()*100 + 'vw';
+    h.style.left =
+      Math.random() * 100 + 'vw';
+
     h.style.top = '95vh';
+
     h.style.color = '#c83c76';
 
     document.body.appendChild(h);
 
-    setTimeout(()=>{
+    setTimeout(() => {
       h.remove();
-    },3000);
+    }, 3000);
 
   }
 
-},1200);
+}, 1200);
 
 </script>
 
